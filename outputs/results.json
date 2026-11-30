@@ -1,0 +1,262 @@
+{
+  "valuation_date": "2026-11-20",
+  "levels": {
+    "spx": 6910.39,
+    "vix": 35.89,
+    "ust2y": 0.0463,
+    "ust10y": 0.0492,
+    "eurusd": 1.0981,
+    "usdjpy": 158.76
+  },
+  "positions": {
+    "equity": 25000000.0,
+    "ust2y": 30000000.0,
+    "ust10y": 25000000.0,
+    "eur": 10000000.0,
+    "jpy": 10000000.0,
+    "put": -523374.0748010093
+  },
+  "book_value": 99476625.92519899,
+  "sensitivities": {
+    "ust2y": {
+      "dv01_usd": 5668.199709678023,
+      "modified_duration": 1.8893999032260078,
+      "convexity": 4.563804445467667
+    },
+    "ust10y": {
+      "dv01_usd": 19560.287419299882,
+      "modified_duration": 7.824114967719953,
+      "convexity": 74.03448365472798
+    },
+    "put": {
+      "delta_per_unit": 0.2292382458271055,
+      "gamma_per_unit": -0.00024440913336558573,
+      "vega_usd_per_vol_pt": -30308.430826416283,
+      "delta_usd_per_1pct_spx": 45847.6491654211,
+      "premium_usd": 523374.0748010093
+    },
+    "factor_deltas_usd_per_unit": {
+      "spx": 29584765.08583524,
+      "vix": -1087769.5844243863,
+      "ust2y": -55404961.69016114,
+      "ust10y": -195602842.70793197,
+      "eurusd": 10000000.016670674,
+      "usdjpy": -10000000.016670674
+    },
+    "usd_per_1pct_spx": 295847.6508583524,
+    "usd_per_1bp_ust2y": -5540.496169016114,
+    "usd_per_1bp_ust10y": -19560.284270793196
+  },
+  "models": [
+    {
+      "model": "Historical simulation",
+      "revaluation": "Full",
+      "var_99": 1143308.7270437449,
+      "var_975": 836123.6280980624,
+      "es_975": 1294280.0847489994,
+      "var_99_10d": 3615459.646205982,
+      "es_975_10d": 4092872.998002598
+    },
+    {
+      "model": "Filtered HS (EWMA)",
+      "revaluation": "Full",
+      "var_99": 2631047.5713206204,
+      "var_975": 1466189.282045326,
+      "es_975": 2875562.661656272,
+      "var_99_10d": 8320102.957627469,
+      "es_975_10d": 9093327.565369954
+    },
+    {
+      "model": "Monte Carlo t(5), EWMA cov",
+      "revaluation": "Full",
+      "var_99": 1648429.549275262,
+      "var_975": 1228156.8687734257,
+      "es_975": 1737693.3031833123,
+      "var_99_10d": 5212791.938034592,
+      "es_975_10d": 5495068.712880787
+    },
+    {
+      "model": "Delta-normal, 500d sample cov",
+      "revaluation": "Delta (linear)",
+      "var_99": 1010252.3671696376,
+      "var_975": 851144.5244470187,
+      "es_975": 1015226.8416738964,
+      "var_99_10d": 3194698.491832768,
+      "es_975_10d": 3210429.161428663
+    },
+    {
+      "model": "Delta-normal, EWMA cov",
+      "revaluation": "Delta (linear)",
+      "var_99": 1324806.825133714,
+      "var_975": 1116158.805271334,
+      "es_975": 1331330.163250861,
+      "var_99_10d": 4189407.02715894,
+      "es_975_10d": 4210035.63355652
+    }
+  ],
+  "hs_delta_vs_full": {
+    "full_var_99": 1143308.7270437449,
+    "delta_var_99": 1012716.6471141978
+  },
+  "standalone_var_99": {
+    "equity": 738601.0193634334,
+    "ust2y": 73627.5464338823,
+    "ust10y": 233396.26785398647,
+    "eur": 103183.7472255404,
+    "jpy": 145528.77804560744,
+    "put": 523428.2571811619
+  },
+  "diversification_benefit": 674456.889059867,
+  "component_var_99": {
+    "spx": 1023784.7206736215,
+    "vix": 346067.076550879,
+    "ust2y": -23210.77412646164,
+    "ust10y": -38816.031664066126,
+    "eurusd": 23430.01710600097,
+    "usdjpy": -6448.183406259596
+  },
+  "stressed_var_99": {
+    "value": 2167109.6764523806,
+    "window_start": "2019-06-17",
+    "window_end": "2020-06-11",
+    "value_10d": 6853002.516980088
+  },
+  "data": {
+    "first_date": "2016-12-01",
+    "last_date": "2026-11-20",
+    "days": 2507
+  },
+  "backtest": {
+    "summary": [
+      {
+        "model": "Historical simulation",
+        "days": 2005,
+        "exceptions_99": 21,
+        "expected_99": 20.05000000000002,
+        "exception_rate": 0.010473815461346634,
+        "kupiec_p": 0.8324225924657075,
+        "christoffersen_ind_p": 3.51708668685502e-05,
+        "cc_p": 0.00018778312858369617,
+        "back_to_back_exceptions": 4,
+        "last_250d_exceptions": 2,
+        "last_250d_zone": "Green",
+        "plus_factor": 0.0,
+        "share_green": 0.8126423690205011,
+        "share_yellow": 0.18735763097949887,
+        "share_red": 0.0,
+        "max_250d_exceptions": 9,
+        "es_z2": -0.15377004955269036,
+        "avg_var99": 1105450.1911718668
+      },
+      {
+        "model": "Filtered HS (EWMA)",
+        "days": 2005,
+        "exceptions_99": 21,
+        "expected_99": 20.05000000000002,
+        "exception_rate": 0.010473815461346634,
+        "kupiec_p": 0.8324225924657075,
+        "christoffersen_ind_p": 0.5048200441771376,
+        "cc_p": 0.7828761180223169,
+        "back_to_back_exceptions": 0,
+        "last_250d_exceptions": 3,
+        "last_250d_zone": "Green",
+        "plus_factor": 0.0,
+        "share_green": 0.8462414578587699,
+        "share_yellow": 0.15375854214123008,
+        "share_red": 0.0,
+        "max_250d_exceptions": 7,
+        "es_z2": -0.011926509740053826,
+        "avg_var99": 1181670.604788371
+      },
+      {
+        "model": "Delta-normal, 500d sample cov",
+        "days": 2005,
+        "exceptions_99": 45,
+        "expected_99": 20.05000000000002,
+        "exception_rate": 0.022443890274314215,
+        "kupiec_p": 1.4798976556429366e-06,
+        "christoffersen_ind_p": 0.00033988470999846143,
+        "cc_p": 1.5149143606230098e-08,
+        "back_to_back_exceptions": 6,
+        "last_250d_exceptions": 4,
+        "last_250d_zone": "Green",
+        "plus_factor": 0.0,
+        "share_green": 0.6093394077448747,
+        "share_yellow": 0.12471526195899772,
+        "share_red": 0.26594533029612755,
+        "max_250d_exceptions": 16,
+        "es_z2": -0.8526427244221906,
+        "avg_var99": 899546.6626249118
+      },
+      {
+        "model": "Delta-normal, EWMA cov",
+        "days": 2005,
+        "exceptions_99": 40,
+        "expected_99": 20.05000000000002,
+        "exception_rate": 0.0199501246882793,
+        "kupiec_p": 8.021536539848384e-05,
+        "christoffersen_ind_p": 0.051439729084926,
+        "cc_p": 6.292584792633171e-05,
+        "back_to_back_exceptions": 3,
+        "last_250d_exceptions": 5,
+        "last_250d_zone": "Yellow",
+        "plus_factor": 0.4,
+        "share_green": 0.3775626423690205,
+        "share_yellow": 0.6082004555808656,
+        "share_red": 0.014236902050113895,
+        "max_250d_exceptions": 10,
+        "es_z2": -0.8876359928701469,
+        "avg_var99": 865953.3564602088
+      }
+    ],
+    "start": "2018-11-29",
+    "end": "2026-11-20"
+  },
+  "stress": [
+    {
+      "scenario": "COVID-19 crash",
+      "type": "Historical",
+      "pnl_total": -13017090.532271162
+    },
+    {
+      "scenario": "2022 rate shock",
+      "type": "Historical",
+      "pnl_total": -10333641.350366019
+    },
+    {
+      "scenario": "Equity -20%, VIX x2.5",
+      "type": "Hypothetical",
+      "pnl_total": -8454085.747506598
+    },
+    {
+      "scenario": "Q4 2018 sell-off",
+      "type": "Historical",
+      "pnl_total": -7876014.021649902
+    },
+    {
+      "scenario": "Rates +200bp parallel",
+      "type": "Hypothetical",
+      "pnl_total": -4647717.25714791
+    },
+    {
+      "scenario": "Flight to quality (equity -15%, VIX x2, rates -100bp)",
+      "type": "Hypothetical",
+      "pnl_total": -3522427.9840912777
+    },
+    {
+      "scenario": "Bear steepener (2y +50bp, 10y +150bp)",
+      "type": "Hypothetical",
+      "pnl_total": -3011480.099358751
+    },
+    {
+      "scenario": "Yen carry unwind (Aug 2024)",
+      "type": "Historical",
+      "pnl_total": -2186711.6442750674
+    },
+    {
+      "scenario": "USD +10% vs EUR and JPY",
+      "type": "Hypothetical",
+      "pnl_total": -1818181.8181818184
+    }
+  ]
+}
