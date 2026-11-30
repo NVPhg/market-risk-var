@@ -1,0 +1,330 @@
+{
+  "valuation_date": "2026-11-20",
+  "curve": {
+    "0.25": 0.0432,
+    "0.5": 0.0438,
+    "1.0": 0.0451,
+    "2.0": 0.0463,
+    "3.0": 0.04650000000000001,
+    "5.0": 0.0471,
+    "7.0": 0.048,
+    "10.0": 0.0492,
+    "20.0": 0.053399999999999996,
+    "30.0": 0.053099999999999994
+  },
+  "balance_sheet": [
+    {
+      "name": "Cash and central bank reserves",
+      "side": "asset",
+      "amount": 500
+    },
+    {
+      "name": "Government bonds",
+      "side": "asset",
+      "amount": 1000
+    },
+    {
+      "name": "Agency bonds",
+      "side": "asset",
+      "amount": 300
+    },
+    {
+      "name": "Corporate bonds (AA)",
+      "side": "asset",
+      "amount": 150
+    },
+    {
+      "name": "Interbank placements",
+      "side": "asset",
+      "amount": 600
+    },
+    {
+      "name": "Corporate loans (floating)",
+      "side": "asset",
+      "amount": 3200
+    },
+    {
+      "name": "Consumer loans",
+      "side": "asset",
+      "amount": 1400
+    },
+    {
+      "name": "Residential mortgages",
+      "side": "asset",
+      "amount": 2550
+    },
+    {
+      "name": "Fixed and other assets",
+      "side": "asset",
+      "amount": 300
+    },
+    {
+      "name": "Retail deposits, stable",
+      "side": "liability",
+      "amount": 2600
+    },
+    {
+      "name": "Retail deposits, less stable",
+      "side": "liability",
+      "amount": 1600
+    },
+    {
+      "name": "Retail term deposits",
+      "side": "liability",
+      "amount": 1800
+    },
+    {
+      "name": "Corporate operational deposits",
+      "side": "liability",
+      "amount": 900
+    },
+    {
+      "name": "Corporate non-operational deposits",
+      "side": "liability",
+      "amount": 1000
+    },
+    {
+      "name": "Interbank borrowing",
+      "side": "liability",
+      "amount": 500
+    },
+    {
+      "name": "Senior bonds issued",
+      "side": "liability",
+      "amount": 700
+    },
+    {
+      "name": "Tier 1 capital",
+      "side": "equity",
+      "amount": 900
+    },
+    {
+      "name": "Undrawn committed credit lines",
+      "side": "off",
+      "amount": 1500
+    }
+  ],
+  "irrbb": {
+    "eve_base": 1577.9918803569617,
+    "tier1": 900,
+    "delta_eve": {
+      "Parallel up": -213.71219138587225,
+      "Parallel down": 262.1785118976412,
+      "Steepener": -111.93294490569005,
+      "Flattener": 68.62025930653695,
+      "Short rates up": -36.12757140613209,
+      "Short rates down": 37.44844326949624
+    },
+    "delta_eve_pct_tier1": {
+      "Parallel up": -0.23745799042874693,
+      "Parallel down": 0.2913094576640458,
+      "Steepener": -0.12436993878410006,
+      "Flattener": 0.07624473256281883,
+      "Short rates up": -0.04014174600681344,
+      "Short rates down": 0.04160938141055138
+    },
+    "worst_eve_scenario": "Parallel up",
+    "worst_delta_eve": -213.71219138587225,
+    "outlier": true,
+    "base_nii": 439.4670000000001,
+    "delta_nii": {
+      "Parallel up": 8.780936073059378,
+      "Parallel down": -8.780936073059378,
+      "Steepener": -5.079935479619714,
+      "Flattener": 7.055646096058068,
+      "Short rates up": 10.006424844486174,
+      "Short rates down": -11.292690514321505
+    },
+    "delta_nii_pct_base": {
+      "Parallel up": 0.019980877001138597,
+      "Parallel down": -0.019980877001138597,
+      "Steepener": -0.011559310436550896,
+      "Flattener": 0.016055007761807065,
+      "Short rates up": 0.02276945673847222,
+      "Short rates down": -0.025696333318136522
+    }
+  },
+  "irrbb_hedge": {
+    "swap_maturity": 10.0,
+    "notional": 862.5417729791669,
+    "target_pct": 0.1,
+    "delta_eve_after": {
+      "Parallel up": -90.00000000000001,
+      "Parallel down": 113.08035394403845,
+      "Steepener": -47.31890833592095,
+      "Flattener": 29.99778043176427,
+      "Short rates up": -15.051479954784533,
+      "Short rates down": 15.636565672071917
+    },
+    "delta_nii_after": {
+      "Parallel up": 23.8754171001948,
+      "Parallel down": -23.8754171001948,
+      "Steepener": -18.28808266421726,
+      "Flattener": 23.66005151176109,
+      "Short rates up": 31.276353824407956,
+      "Short rates down": -32.562619494243286
+    },
+    "worst_after": "Parallel up",
+    "worst_after_pct_tier1": -0.10000000000000002
+  },
+  "lcr": {
+    "hqla": 1830.0,
+    "hqla_by_level": {
+      "L1": 1500.0,
+      "L2A": 255.0,
+      "L2B": 75.0
+    },
+    "outflows": 1586.6,
+    "inflows": 283.15,
+    "net_outflows": 1303.4499999999998,
+    "lcr": 1.4039663968698457,
+    "outflow_items": {
+      "Retail deposits, stable": 130.0,
+      "Retail deposits, less stable": 160.0,
+      "Retail term deposits": 21.6,
+      "Corporate operational deposits": 225.0,
+      "Corporate non-operational deposits": 400.0,
+      "Interbank borrowing": 500.0,
+      "Undrawn committed credit lines": 150.0
+    },
+    "inflow_items": {
+      "Interbank placements": 210.0,
+      "Corporate loans (floating)": 48.0,
+      "Consumer loans": 17.5,
+      "Residential mortgages": 7.65
+    }
+  },
+  "nsfr": {
+    "asf": 8080.0,
+    "rsf": 6202.5,
+    "nsfr": 1.3027005239822653,
+    "asf_items": {
+      "Retail deposits, stable": 2470.0,
+      "Retail deposits, less stable": 1440.0,
+      "Retail term deposits": 1620.0,
+      "Corporate operational deposits": 450.0,
+      "Corporate non-operational deposits": 500.0,
+      "Interbank borrowing": 0.0,
+      "Senior bonds issued": 700.0,
+      "Tier 1 capital": 900.0
+    },
+    "rsf_items": {
+      "Cash and central bank reserves": 0.0,
+      "Government bonds": 50.0,
+      "Agency bonds": 45.0,
+      "Corporate bonds (AA)": 75.0,
+      "Interbank placements": 90.0,
+      "Corporate loans (floating)": 2720.0,
+      "Consumer loans": 1190.0,
+      "Residential mortgages": 1657.5,
+      "Fixed and other assets": 300.0,
+      "Undrawn committed credit lines": 75.0
+    }
+  },
+  "liquidity_stress": [
+    {
+      "scenario": "Business as usual",
+      "survival_days": ">90",
+      "buffer_day0": 1830.0,
+      "buffer_day30": 1719.8792211379725,
+      "buffer_day90": 2202.2308219178085,
+      "min_buffer": 1684.7081127982435,
+      "outflows_90d": 439.0,
+      "inflows_90d": 811.2308219178083,
+      "hqla_gap_30d": 0.0,
+      "hqla_gap_90d": 0.0
+    },
+    {
+      "scenario": "Idiosyncratic (rating downgrade)",
+      "survival_days": ">90",
+      "buffer_day0": 1830.0,
+      "buffer_day30": 288.77040968017263,
+      "buffer_day90": 551.2308219178085,
+      "min_buffer": 240.55954013695532,
+      "outflows_90d": 2090.0,
+      "inflows_90d": 811.2308219178083,
+      "hqla_gap_30d": 0.0,
+      "hqla_gap_90d": 0.0
+    },
+    {
+      "scenario": "Market-wide",
+      "survival_days": ">90",
+      "buffer_day0": 1755.0,
+      "buffer_day30": 655.3997542551731,
+      "buffer_day90": 912.8746575342466,
+      "min_buffer": 630.7245927325139,
+      "outflows_90d": 1535.0,
+      "inflows_90d": 692.8746575342466,
+      "hqla_gap_30d": 0.0,
+      "hqla_gap_90d": 0.0
+    },
+    {
+      "scenario": "Combined",
+      "survival_days": 29,
+      "buffer_day0": 1755.0,
+      "buffer_day30": -20.714644858748443,
+      "buffer_day90": 132.87465753424658,
+      "min_buffer": -103.77177482680963,
+      "outflows_90d": 2315.0,
+      "inflows_90d": 692.8746575342466,
+      "hqla_gap_30d": 20.714644858748443,
+      "hqla_gap_90d": 103.77177482680963
+    }
+  ],
+  "frtb": {
+    "es_1d_sqrt10": 3725788.8602105547,
+    "es_10d_overlapping": 2492692.361601432,
+    "es_lh_current": 2546101.2520916765,
+    "es_lh_stressed": 8531559.002011934,
+    "stress_window": [
+      "2019-06-17",
+      "2020-06-11"
+    ],
+    "terms_current": [
+      {
+        "lh": 10,
+        "factors": [
+          "spx",
+          "vix",
+          "ust2y",
+          "ust10y",
+          "eurusd",
+          "usdjpy"
+        ],
+        "es": 2492692.361601432,
+        "scaled": 2492692.361601432
+      },
+      {
+        "lh": 20,
+        "factors": [
+          "vix"
+        ],
+        "es": 518764.2781810239,
+        "scaled": 518764.2781810239
+      }
+    ],
+    "terms_stressed": [
+      {
+        "lh": 10,
+        "factors": [
+          "spx",
+          "vix",
+          "ust2y",
+          "ust10y",
+          "eurusd",
+          "usdjpy"
+        ],
+        "es": 8306923.325785736,
+        "scaled": 8306923.325785736
+      },
+      {
+        "lh": 20,
+        "factors": [
+          "vix"
+        ],
+        "es": 1944871.1690823392,
+        "scaled": 1944871.1690823392
+      }
+    ]
+  }
+}
